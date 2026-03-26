@@ -1,0 +1,10 @@
+streamlit
+transformers
+datasets
+torch
+scikit-learn
+accelerate
+numpy
+pandas
+safetensors
+sentencepiece

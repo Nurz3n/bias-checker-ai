@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+trained_bias_model/
+*.pyc
